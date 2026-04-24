@@ -32,6 +32,7 @@ cd ~/code/ai-prompts
 | `/bug-fix <опис>` | Виправити баг мінімальними змінами + regression test |
 | `/bug-test <опис>` | Написати regression test окремо |
 | `/bug-review` | Ревʼю багфіксу (staged / PR) |
+| `/commit-msg [контекст]` | Згенерувати commit message для staged changes або поточного diff |
 | `/feat-plan <опис>` | Спланувати реалізацію фічі перед кодом |
 | `/feat-impl <опис>` | Реалізувати фічу згідно з планом і архітектурою |
 | `/feat-review` | Ревʼю реалізації фічі |
